@@ -26,14 +26,10 @@ Ask your agent:
 
 Your agent does the editing. There’s no separate linter to run.
 
-## What it checks
+## Sources
 
-The skill includes two references your agent can read offline:
-
-- [The Elements of Style](skills/nickplint/elements-of-style.md) by William Strunk Jr. covers grammar, sentence structure, and how to cut needless words. The 1918 edition is in the public domain. The text comes from [Project Gutenberg](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm).
-- [Claudisms](skills/nickplint/claudisms.md) lists phrases and sentence patterns that Claude and other models overuse. The [original banlist](https://claudisms.ai/claudisms.md) is free to copy and adapt.
-
-Keep literal instructions; replace vague metaphors. If a draft says “double-click on the problem,” the agent should say what to investigate. If a dialog says “double-click the file,” the reader needs both clicks.
+- William Strunk Jr., [The Elements of Style](skills/nickplint/elements-of-style.md) (1918). Public domain. Text from [Project Gutenberg](https://www.gutenberg.org/files/37134/37134-h/37134-h.htm).
+- [Claudisms](skills/nickplint/claudisms.md), a list of phrases and sentence patterns AI models overuse. The [original banlist](https://claudisms.ai/claudisms.md) is free to copy and adapt.
 
 ## Test a local checkout
 
