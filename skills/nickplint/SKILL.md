@@ -1,9 +1,9 @@
 ---
-name: writing-clearly-and-concisely
+name: nickplint
 description: Write or edit prose using Strunk's rules and the Claudisms banlist. Use for documentation, commit messages, UI text, reports, scripts, and requests to remove AI writing habits.
 ---
 
-# Writing Clearly and Concisely
+# nickplint
 
 Use this skill whenever you write or edit prose for people. Preserve the author's meaning, voice, and level of certainty. Keep direct quotations, code, and identifiers intact.
 

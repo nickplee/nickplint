@@ -5,18 +5,18 @@ An agent skill based on William Strunk Jr.'s *The Elements of Style* (1918). Use
 ## Install
 
 ```sh
-npx skills add nickplee/nickplint --skill writing-clearly-and-concisely
+npx skills add nickplee/nickplint --skill nickplint
 ```
 
 The [skills CLI](https://www.skills.sh/) installs into the current project by default. Add `-g` to install for your user account.
 
 ## Usage
 
-Ask your agent to use `writing-clearly-and-concisely` when drafting or reviewing prose. The [skill](skills/writing-clearly-and-concisely/SKILL.md) summarizes Strunk's rules and links to the [full reference](skills/writing-clearly-and-concisely/elements-of-style.md).
+Ask your agent to use `nickplint` when drafting or reviewing prose. The [skill](skills/nickplint/SKILL.md) summarizes Strunk's rules and links to the [full reference](skills/nickplint/elements-of-style.md).
 
 ## Develop
 
-From the repository root, run `npx skills add . --list` to check discovery. Use `npx skills add . --skill writing-clearly-and-concisely` to test installation from a local checkout.
+From the repository root, run `npx skills add . --list` to check discovery. Use `npx skills add . --skill nickplint` to test installation from a local checkout.
 
 ## Source
 
