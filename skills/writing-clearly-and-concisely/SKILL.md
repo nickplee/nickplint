@@ -1,33 +1,21 @@
 ---
 name: writing-clearly-and-concisely
-description: Apply Strunk's timeless writing rules to ANY prose humans will read—documentation, commit messages, error messages, explanations, reports, or UI text. Makes your writing clearer, stronger, and more professional.
+description: Write or edit prose using Strunk's rules and the Claudisms banlist. Use for documentation, commit messages, UI text, reports, scripts, and requests to remove AI writing habits.
 ---
 
 # Writing Clearly and Concisely
 
-## Overview
+Use this skill whenever you write or edit prose for people. Preserve the author's meaning, voice, and level of certainty. Keep direct quotations, code, and identifiers intact.
 
-William Strunk Jr.'s *The Elements of Style* (1918) teaches you to write clearly and cut ruthlessly.
+## Draft and review
 
-The [full reference](elements-of-style.md) is about 12,000 tokens. Read it only when writing or editing prose.
+1. Draft with Strunk's rules below. Consult [The Elements of Style](elements-of-style.md) for examples or usage questions.
+2. Before returning the draft, check it against the [Claudisms banlist](claudisms.md). Check sentence patterns as well as exact phrases. For scripts, also review the spoken-word examples.
+3. Rewrite each match in plain English. Cut filler, state the action or result, and remove invented reactions or unsupported claims. Respect the exceptions in each entry. For example, keep “double-click” in a mouse instruction, but replace “double-click on the issue” with the specific action you mean.
 
-## When to Use This Skill
+Cut openings like “It's worth noting that” and contrasts like “It's not just X, it's Y.” Avoid em dashes and emoji in your prose. If context is tight, consult the relevant sections of each reference.
 
-Use this skill whenever you write prose for humans:
-
-- Documentation, README files, technical explanations
-- Commit messages, pull request descriptions
-- Error messages, UI copy, help text, comments
-- Reports, summaries, or any explanation
-- Editing to improve clarity
-
-**If you're writing sentences for a human to read, use this skill.**
-
-## Limited Context Strategy
-
-When context is tight, use the summary below and consult only the relevant sections of the [reference](elements-of-style.md). If your agent supports delegation, you can ask a subagent to review the draft against the full reference.
-
-## All Rules
+## Strunk's rules
 
 ### Elementary Rules of Usage (Grammar/Punctuation)
 1. Form possessive singular by adding 's

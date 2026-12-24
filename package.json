@@ -1,7 +1,7 @@
 {
   "name": "elements-of-style",
   "version": "1.0.0",
-  "description": "Writing guidance based on William Strunk Jr.'s The Elements of Style (1918)",
+  "description": "An agent skill for writing and editing prose with Strunk's The Elements of Style and the Claudisms banlist",
   "author": {
     "name": "Jesse Vincent",
     "url": "https://github.com/obra"
