@@ -1,5 +1,5 @@
 {
-  "name": "elements-of-style",
+  "name": "nickplint",
   "version": "1.0.0",
   "description": "An agent skill for writing and editing prose with Strunk's The Elements of Style and the Claudisms banlist",
   "author": {
@@ -7,7 +7,10 @@
     "url": "https://github.com/obra"
   },
   "license": "Public Domain",
-  "repository": "https://github.com/nickplee/nickplint",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nickplee/nickplint.git"
+  },
   "homepage": "https://github.com/nickplee/nickplint",
   "files": [
     "skills/"
