@@ -6,11 +6,14 @@
     "name": "Jesse Vincent",
     "url": "https://github.com/obra"
   },
+  "contributors": [
+    {
+      "name": "Nicholas P. Lee",
+      "url": "https://github.com/nickplee"
+    }
+  ],
   "license": "Public Domain",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/nickplee/nickplint.git"
-  },
+  "repository": "github:nickplee/nickplint",
   "homepage": "https://github.com/nickplee/nickplint",
   "files": [
     "skills/"
