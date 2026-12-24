@@ -1,8 +1,8 @@
 # nickplint: my personal evolving prose linter
 
-If you keep deleting “it’s worth noting that” from your agent’s drafts, let the agent do it.
+Claude spends six paragraphs explaining what “surprised” it and where the “load-bearing insight lands,” then replaces “idempotent” with “a promise the system keeps.” Now you have to translate the documentation back into English.
 
-[nickplint](skills/nickplint/SKILL.md) teaches your agent to cut filler and write in plain English while preserving your meaning and voice.
+[nickplint](skills/nickplint/SKILL.md) uses Strunk’s rules and the [Claudisms banlist](skills/nickplint/claudisms.md) to cut the performance.
 
 | Before | After |
 | --- | --- |
